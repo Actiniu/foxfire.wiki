@@ -55,6 +55,7 @@ Some features read their rules from data files, so datapacks can change or exten
 |---|---|
 | [Infused Stations](infused) | Fuel-free furnace, blast furnace, smoker, brewing stands and quern |
 | [Birb](birb) | Breedable parrots with inherited colours |
+| [Confluence](confluence) | Custom beacons with longer range and new effects |
 | [Encaged](encaged) | Craftable mob spawners, behind a long crafting chain |
 | [Woodwork](woodwork) | Sawmill, the lumberjack villager, and resined wood |
 | [Apiary](apiary) | A hive you can see into, a honey press, and the beekeeper villager |
