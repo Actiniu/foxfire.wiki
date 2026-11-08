@@ -60,7 +60,7 @@ Some features read their rules from data files, so datapacks can change or exten
 | [Woodwork](woodwork) | Sawmill, the lumberjack villager, and resined wood |
 | [Apiary](apiary) | A hive you can see into, a honey press, and the beekeeper villager |
 | [Stowage](stowage) | Sorting hopper, chest sort buttons, and a double ender chest |
-| [Dark Heart](dark heart) | Permanent extra hearts, earned from the warden |
+| [DarkHeart](dark heart) | Permanent extra hearts, earned from the warden |
 | [Stonemill](stonemill) | The quern, which grinds rock into gravel, sand, clay and quartz |
 
 ## Bugs and suggestions
